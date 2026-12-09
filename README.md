@@ -1,6 +1,6 @@
 <h1>ExpNo 6 : Implement Minimax Search Algorithm for a Simple TIC-TAC-TOE game</h1> 
-<h3>Name : Abhishek Kannan M</h3>
-<h3>Register Number: 212224040007 </h3>
+<h3>Name : Bandi Poorvika</h3>
+<h3>Register Number: 212224050044 </h3>
 <h3>Date:4/12/26<h3>
 <H3>Aim:</H3>
 <p>
